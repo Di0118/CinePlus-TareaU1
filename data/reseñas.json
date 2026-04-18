@@ -1,0 +1,35 @@
+[
+ 
+  { "peliId": 1, "usuario": "Anneliese", "calificacion": 5, "comentario": "¡Amé! La mejor de su género, la volvería a ver mil veces." },
+  { "peliId": 1, "usuario": "María G.", "calificacion": 4, "comentario": "Muy buena trama y excelentes actuaciones. Amo el miserio y la acción." },
+  { "peliId": 1, "usuario": "Carlos R.", "calificacion": 3, "comentario": "Está bien para pasar el rato, pero el final fue predecible." }, 
+
+  {"peliId": 2, "usuario": "Roberto.L","calificacion":5, "comentario":"Una historia muy conmovedora, me gusto mucho."},
+  {"peliId": 2, "usuario": "Rubi","calificacion":5, "comentario":"Amo el romace y me encató la interpretacion de los actores."},
+  {"peliId": 2, "usuario": "Juan.L","calificacion":2, "comentario":"No me gusto mucho, se me hizo aburrida."},
+
+  {"peliId": 3, "usuario":"Elena.A", "calificacion":4,"comentario":"Amé los efectos especiales"},
+  {"peliId": 3, "usuario":"Miguel.H", "calificacion":5,"comentario":"¡De mis favoritas! No se la pueden perder."},
+  {"peliId": 3, "usuario": "Roberto F.", "calificacion": 5, "comentario": "No me gusto mucho la actuación, pudo haber sido mejor."},
+
+  { "peliId": 4, "usuario": "Harry H.", "calificacion": 5, "comentario": "Ame la historia es de mis peliculas favoritas.Recomendada." },
+  { "peliId": 4, "usuario": "Valeria J.", "calificacion": 4, "comentario": "Divertida y emocionante, cumplió mis expectativas." },
+  { "peliId": 4, "usuario": "Martina D.", "calificacion": 4, "comentario": "Muy buena producción, vale la pena verla en el cine." },
+  
+  { "peliId": 5, "usuario": "Fernando A.", "calificacion": 5, "comentario": "Excelente ritmo, nunca te aburres. ¡10 de 10!" },
+  { "peliId": 5, "usuario": "Isabel K.", "calificacion": 5, "comentario": "Los personajes están muy bien desarrollados." },
+  { "peliId": 5, "usuario": "Eduardo N.", "calificacion": 4, "comentario": "Un clásico instantáneo, me sorprendió mucho." },
+  
+  { "peliId": 6, "usuario": "Gabriela C.", "calificacion": 4, "comentario": "Muy original, me encanta la evolución del personaje." },
+  { "peliId": 6, "usuario": "Andrés W.", "calificacion": 3, "comentario": "Buenos visuales, pero el guion es un poco flojo." },
+  { "peliId": 6, "usuario": "Paula Q.", "calificacion": 5, "comentario": "Me mantuvo al borde del asiento todo el tiempo." },
+  
+  { "peliId": 7, "usuario": "Esteban Z.", "calificacion": 5, "comentario": "La mejor fotografía que he visto en mucho tiempo." },
+  { "peliId": 7, "usuario": "Mónica X.", "calificacion": 4, "comentario": "Te hace reflexionar mucho, muy necesaria." },
+  { "peliId": 7, "usuario": "Edward V.", "calificacion": 4, "comentario": "Amo este tipo de películas. La animación es preciosa." },
+  
+  { "peliId": 8, "usuario": "Humberto O.", "calificacion": 2, "comentario": "Me decepcionó un poco, esperaba algo más emocionante." },
+  { "peliId": 8, "usuario": "Héctor Y.", "calificacion": 4, "comentario": "Muy sólida, cumple con lo que promete el tráiler." },
+  { "peliId": 8, "usuario": "Sofía L.", "calificacion": 5, "comentario": "¡Amé el final! Fue totalmente inesperado." }
+]
+  

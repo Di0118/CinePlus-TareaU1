@@ -1,0 +1,106 @@
+[
+  {
+    "id": 1,
+    "titulo": "Sherlock Holmes",
+    "generos": ["Misterio", "Acción", "Aventura"],
+    "imagen": "https://www.aceprensa.com/wp-content/uploads/2010/01/10528-0.jpg",
+    "sinopsis": "En esta versión cargada de acción, el legendario detective Sherlock Holmes y su leal compañero, el Dr. John Watson, deben enfrentarse a un nuevo y oscuro enemigo: Lord Blackwood. Tras ser supuestamente ejecutado por practicar magia negra, Blackwood regresa de entre los muertos con un plan que amenaza la seguridad de todo Londres. Holmes tendrá que usar su inigualable intelecto, sus habilidades de combate y su aguda capacidad de deducción para desentrañar un complot que mezcla lo sobrenatural con la conspiración política antes de que sea demasiado tarde.",
+    "trailer": "https://www.youtube.com/embed/iKUzhzustok",
+    "estreno": "2026-04-15",
+    "precios": {
+      "estreno": 5.50,
+      "normal": 10.50
+    }
+  },
+  {
+    "id": 2,
+    "titulo": "50 primeras citas",
+    "generos": ["Comedia", "Romance"],
+    "imagen": "50-primeras-citas.jpg",
+    "sinopsis": "Henry Roth es un biólogo marino que vive en Hawái y evita el compromiso a toda costa, hasta que conoce a la encantadora Lucy Whitmore. Sin embargo, hay un gran obstáculo: debido a un accidente automovilístico años atrás, Lucy sufre de pérdida de memoria a corto plazo y olvida todo lo que sucedió durante el día al quedarse dormida. Henry, profundamente enamorado, decide que no se rendirá y se propone conquistarla cada mañana de una forma creativa y diferente, demostrando que el amor verdadero es capaz de reinventarse infinitamente a pesar de las adversidades médicas.",
+    "trailer": "https://www.youtube.com/embed/17KJk3ErIx0",
+    "estreno": "2026-08-15",
+    "precios": {
+      "estreno": 10.50,
+      "normal": 15.50
+    }
+  },
+  {
+    "id": 3,
+    "titulo": "Batman Caballero de la Noche",
+    "generos": ["Acción", "Aventura"],
+    "imagen": "batman-caballero-de-la-noche.webp",
+    "sinopsis": "Batman se propone desmantelar las organizaciones criminales que restan en Gotham con la ayuda del teniente Jim Gordon y el fiscal Harvey Dent. Sin embargo, la ciudad se ve sumergida en el caos por la aparición de una mente maestra criminal conocida como el Joker. Este villano empuja al Caballero de la Noche al límite, forzándolo a cuestionar sus principios y la delgada línea que separa al héroe del vigilante en una lucha épica por el alma de la ciudad.",
+    "trailer": "https://www.youtube.com/embed/dzQtWkpc2-c",
+    "estreno": "2026-01-15",
+    "precios": {
+      "estreno": 5.50,
+      "normal": 12.50
+    }
+  },
+  {
+    "id": 4,
+    "titulo": "Diario de una pasión",
+    "generos": ["Drama", "Romance"],
+    "imagen": "https://pics.filmaffinity.com/Diario_de_una_pasiaon-513920614-large.jpg",
+    "sinopsis": "La película narra la historia de Noah Calhoun y Allie Nelson, dos jóvenes de distintas clases sociales que se enamoran perdidamente durante un verano en la década de los 40 en Carolina del Norte. A pesar de la fuerte oposición de los padres de Allie y de ser separados por la Segunda Guerra Mundial, su conexión permanece intacta a través de los años. La historia es leída en la actualidad por un anciano a una mujer que sufre de Alzheimer, revelando cómo el poder de un amor inquebrantable puede trascender el tiempo, las barreras sociales y hasta el olvido de la memoria.",
+    "trailer": "https://www.youtube.com/embed/fwlmQ3PCZ9g",
+    "estreno": "2026-06-20",
+    "precios": {
+      "estreno": 10.50,
+      "normal": 15.50
+    }
+  },
+  {
+    "id": 5,
+    "titulo": "Maléfica",
+    "generos": ["Fantasía", "Acción", "Aventura"],
+    "imagen": "https://m.media-amazon.com/images/M/MV5BMjAwOTk2MGItZTlmYS00Yzk5LTgyNTYtMjkxY2FkZWI1NzcxXkEyXkFqcGc@._V1_.jpg",
+    "sinopsis": "Esta es la historia jamás contada de la villana más emblemática de Disney, Maléfica. Siendo una joven hada de corazón puro que vive en un reino forestal pacífico, su vida cambia drásticamente cuando sufre una traición despiadada por parte del hombre que amaba. Consumida por el deseo de venganza y el dolor, Maléfica lanza una poderosa maldición sobre la hija recién nacida del rey, Aurora. Sin embargo, a medida que la niña crece, Maléfica se da cuenta de que Aurora podría ser la clave para restaurar la paz en el reino y para sanar su propio corazón.",
+    "trailer": "https://www.youtube.com/embed/nlmepzBRb80",
+    "estreno": "2026-05-30",
+    "precios": {
+      "estreno": 5.50,
+      "normal": 8.50
+    }
+  },
+  {
+    "id": 6,
+    "titulo": "Iron Man",
+    "generos": ["Ciencia Ficción", "Acción", "Aventura"],
+    "imagen": "https://i.blogs.es/7ccbec/iron-man/1200_900.jpg",
+    "sinopsis": "Tony Stark es un genio multimillonario y fabricante de armas que vive una vida de excesos hasta que es secuestrado por un grupo terrorista en Afganistán. Durante su cautiverio, Stark construye una armadura rudimentaria de alta tecnología para escapar y salvar su vida de una herida mortal en el pecho. Tras regresar a casa, decide dar un giro radical a su empresa y perfecciona su traje para convertirse en Iron Man, un superhéroe dedicado a proteger al mundo. Ahora deberá enfrentarse a conspiraciones dentro de su propia compañía mientras aprende lo que significa ser un verdadero héroe.",
+    "trailer": "https://www.youtube.com/watch?v=8ugaeA-nMTc",
+    "estreno": "2026-10-30",
+    "precios": {
+      "estreno": 6.50,
+      "normal": 12.50
+    }
+  },
+  {
+    "id": 7,
+    "titulo": "El Castillo Vagabundo",
+    "generos": ["Animación", "Fantasía", "Aventura"],
+    "imagen": "https://pbs.twimg.com/media/Fn6Wm_0XoA8CHV5.jpg",
+    "sinopsis": "Sophie es una joven sombrerera cuya vida da un giro mágico y aterrador cuando una bruja rencorosa le lanza un hechizo que la convierte en una anciana. Decidida a encontrar una cura, Sophie se aventura a las tierras baldías donde encuentra el legendario castillo vagabundo del enigmático y vanidoso mago Howl. Allí entabla amistad con Calcifer, un demonio de fuego, y otros habitantes del castillo. En medio de una guerra tecnológica y mágica, Sophie descubrirá que su maldición está ligada a sus propios miedos y que el amor es la fuerza más poderosa para romper cualquier hechizo.",
+    "trailer": "https://www.youtube.com/embed/yFASVoEQijc",
+    "estreno": "2026-07-18",
+    "precios": {
+      "estreno": 6.50,
+      "normal": 9.50
+    }
+  },
+  {
+    "id": 8,
+    "titulo": "Enola Holmes",
+    "generos": ["Misterio", "Aventura"],
+    "imagen": "https://m.media-amazon.com/images/M/MV5BMTRlYmI1NTMtYTVkYi00MjJkLWE3ZGItOThkYTdhNzBhMThhXkEyXkFqcGc@._V1_.jpg",
+    "sinopsis": "Cuando su madre desaparece misteriosamente, Enola Holmes, la hermana adolescente de Sherlock, decide emprender un viaje para encontrarla. Demostrando que tiene un intelecto tan agudo como el de sus hermanos, Enola se convierte en una superdetective por derecho propio mientras desentraña una conspiración política que amenaza con cambiar el curso de la historia. A través de ingenio, disfraces y valentía, Enola lucha por su libertad en un mundo que intenta imponerle reglas, demostrando que el futuro está en sus propias manos.",
+    "trailer": "https://www.youtube.com/embed/1d0Zf9sXlHk",
+    "estreno": "2026-02-23",
+    "precios": {
+      "estreno": 5.00,
+      "normal": 8.00
+    }
+  }
+]

@@ -1,0 +1,23 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/*Colores personalizaods*/
+.navbar {
+background-color: #1a1a1a !important; /*negro elegante*/
+}
+   .card:hover{
+    transform: scale(1.03);/*Efecto de zoom al pasar el mouse*/
+   } 
+   /*Footer al fondo*/
+   footer{
+    margin-top: auto; 
+    background-color: #1a1a1a;
+    color: white;
+    padding: 20px 0;
+   }
+  

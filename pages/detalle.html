@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Detalle de Película</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-light">
+    <div class="container py-5" ide="detalle-pelicula">
+      <div class="text-center mb-4">
+        <h2 id="titulo" class="mb-3 display-4"></h2>
+
+        <!-- Componente: Alerta informativa -->
+        <div class="alert alert-info" role="alert">
+          ¡Disfruta del tráiler oficial y conoce más sobre esta película!
+        </div>
+
+       <div class="ratio ratio-16x9 mb-4">
+          <iframe id="trailer" src="" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="card mb-4">
+        <div class="row g-0">
+          <div class="col-md-4">
+            <img
+              id="poster"
+              src=""
+              class="img-fluid rounded-start"
+              alt="Poster de la película"
+            />
+          </div>
+          <div class="col-md-8">
+            <div class="card-body">
+              <h5 class="card-title">Sinopsis</h5>
+              <p id="sinopsis" class="card-text"></p>
+
+              <div id="seccion-precio" class="mb-3">
+                </div>
+
+            <div class="mt-5">
+                 <h3>Reseñas de Usuarios</h3>
+                 <hr>
+                 <div id="contenedor-reseñas" class="row">
+                     </div>
+            </div>
+
+              <h6 class="text-muted">Géneros:</h6>
+              <div id="genero"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center">
+        <a href="../index.html" class="btn btn-secondary">Volver al inicio</a>
+      </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script>
+  $(function () {
+    const urlParams = new URLSearchParams(window.location.search);
+    const id = urlParams.get("id");
+
+    // Función para estrellas de las reseñas
+    function generarEstrellas(calificacion) {
+      let estrellasHtml = "";
+      for (let i = 1; i <= 5; i++) {
+        if (i <= calificacion) {
+          estrellasHtml += '<span class="text-warning h5">★</span>';
+        } else {
+          estrellasHtml += '<span class="text-muted h5">★</span>';
+        }
+      }
+      return estrellasHtml;
+    }
+
+    // --- AJAX 1: CARGAR DATOS DE LA PELÍCULA ---
+    $.ajax({
+      url: "../data/peliculas.json",
+      method: "GET",
+      dataType: "json",
+      success: function (peliculas) {
+        const peli = peliculas.find((p) => p.id == id);
+        if (peli) {
+          $("#titulo").text(peli.titulo);
+          
+          let rutaImagen = peli.imagen.startsWith('http') ? peli.imagen : "../img/" + peli.imagen;
+          $("#poster").attr("src", rutaImagen);
+          
+          $("#sinopsis").text(peli.sinopsis);
+          
+          // Ajustar URL del trailer para que sea embed
+          let urlEmbed = peli.trailer.replace("watch?v=", "embed/");
+          $("#trailer").attr("src", urlEmbed);
+
+          // 1. Mostrar los géneros 
+          let listaGeneros = ""; 
+          peli.generos.forEach(function(g) {
+            listaGeneros += `<span class="badge bg-secondary me-1">${g}</span>`;
+          });
+          $("#genero").html(listaGeneros);
+
+          // 2. Lógica de precio y estreno
+          let hoy = new Date();
+          let fechaPeli = new Date(peli.estreno);
+          let contenidoPrecio = "";
+
+          if (fechaPeli > hoy) {
+            contenidoPrecio = `
+              <span class="badge bg-danger">¡Próximo Estreno!</span>
+              <p class="h4 text-success">Precio: $${peli.precios.estreno}</p>
+            `;
+          } else {
+            contenidoPrecio = `
+              <span class="badge bg-success">En Cartelera</span>
+              <p class="h4 text-dark">Precio: $${peli.precios.normal}</p>
+            `;
+          }
+          $("#seccion-precio").html(contenidoPrecio);
+
+          // --- AJAX 2: CARGAR RESEÑAS ---
+          cargarReseñas(id);
+
+        } else {
+          mostrarError();
+        }
+      },
+      error: function () {
+        mostrarError();
+      },
+    });
+
+    // --- FUNCIÓN PARA CARGAR RESEÑAS CON AJAX ---
+    function cargarReseñas(peliIdActual) {
+      $.ajax({
+        url: "../data/reseñas.json",
+        method: "GET",
+        dataType: "json",
+        success: function (todasLasReseñas) {
+          // Filtrar por ID
+          const reseñasFiltradas = todasLasReseñas.filter(r => r.peliId == peliIdActual);
+          let htmlReseñas = "";
+          
+          if (reseñasFiltradas.length > 0) {
+            reseñasFiltradas.forEach(res => {
+              htmlReseñas += `
+                <div class="col-md-6 mb-3">
+                  <div class="card p-3 border-0 bg-white shadow-sm h-100">
+                    <div class="d-flex justify-content-between align-items-center">
+                      <strong class="text-secondary">${res.usuario}</strong>
+                      <div>${generarEstrellas(res.calificacion)}</div>
+                    </div>
+                    <p class="mb-0 mt-2 small text-muted"><em>"${res.comentario}"</em></p>
+                  </div>
+                </div>`;
+            });
+          } else {
+            htmlReseñas = "<p class='text-muted'>Aún no hay reseñas para esta película.</p>";
+          }
+          $("#contenedor-reseñas").html(htmlReseñas);
+        },
+        error: function() {
+          $("#contenedor-reseñas").html("<p class='text-danger'>Error al cargar las reseñas.</p>");
+        }
+      });
+    }
+
+    function mostrarError() {
+      $(".container").html(`
+        <div class="alert alert-danger text-center" role="alert">
+          No se pudo cargar la información de la película.
+        </div>
+        <div class="text-center">
+          <a href="../index.html" class="btn btn-secondary mt-3">Volver al inicio</a>
+        </div>
+      `);
+    }
+  });
+</script>
